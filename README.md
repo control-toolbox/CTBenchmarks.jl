@@ -8,12 +8,12 @@ please see the user guide: https://github.com/orgs/control-toolbox/discussions/6
 The CTBenchmarks.jl repo is part of the [control-toolbox ecosystem](https://github.com/control-toolbox).
 
 | **Category** | **Badge** |
-|-----------------------|-----------|
-| **Documentation** | [![Stable Docs](https://img.shields.io/badge/docs-stable-blue.svg)](https://control-toolbox.org/CTBenchmarks.jl/stable/) [![Dev Docs](https://img.shields.io/badge/docs-dev-8A2BE2.svg)](https://control-toolbox.org/CTBenchmarks.jl/dev/) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/control-toolbox/CTBenchmarks.jl) |
+|:----------------------|:----------|
+| **Documentation** | [![Stable Docs](https://img.shields.io/badge/docs-stable-blue.svg)](https://control-toolbox.org/CTBenchmarks.jl/stable/) [![Dev Docs](https://img.shields.io/badge/docs-dev-8A2BE2.svg)](https://control-toolbox.org/CTBenchmarks.jl/dev/) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue.svg)](https://deepwiki.com/control-toolbox/CTBenchmarks.jl) |
 | **CI / Build** | [![Build Status](https://github.com/control-toolbox/CTBenchmarks.jl/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/control-toolbox/CTBenchmarks.jl/actions/workflows/CI.yml?query=branch%3Amain) |
 | **Test Coverage** | [![Coverage](https://codecov.io/gh/control-toolbox/CTBenchmarks.jl/branch/main/graph/badge.svg)](https://codecov.io/gh/control-toolbox/CTBenchmarks.jl) |
 | **Release / Version** | [![Release](https://img.shields.io/github/v/release/control-toolbox/CTBenchmarks.jl.svg)](https://github.com/control-toolbox/CTBenchmarks.jl/releases) |
-| **License** | [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/control-toolbox/CTBenchmarks.jl/blob/master/LICENSE) |
+| **License** | [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/control-toolbox/CTBenchmarks.jl/blob/main/LICENSE) |
 | **Code Style / Quality** | [![Code Style: Blue](https://img.shields.io/badge/code%20style-blue-4495d1.svg)](https://github.com/JuliaDiff/BlueStyle) [![Aqua.jl](https://raw.githubusercontent.com/JuliaTesting/Aqua.jl/master/badge.svg)](https://github.com/JuliaTesting/Aqua.jl) |
 
 ## About control-toolbox
@@ -31,7 +31,7 @@ The **control-toolbox** ecosystem brings together <a href="https://julialang.org
   </a>
 </p>
 
-- Complementing it, [OptimalControlProblems.jl](https://github.com/control-toolbox/OptimalControlProblems.jl) offers a curated collection of benchmark optimal control problems formulated with ODEs in Julia. Each problem is available both in the **OptimalControl** DSL and in **JuMP**, with discretised versions ready to be solved using the solver of your choice. This makes the package particularly useful for benchmarking and comparing different solution strategies.  
+- Complementing it, [OptimalControlProblems.jl](https://github.com/control-toolbox/OptimalControlProblems.jl) offers a curated collection of benchmark optimal control problems formulated with ODEs in Julia. Each problem is available in one or more modelings (**OptimalControl**, **JuMP**, **ModelingToolkit**), ready to be solved with the solver of your choice. This makes the package particularly useful for benchmarking and comparing different solution strategies.  
 
 <p align="right">
   <a href="http://control-toolbox.org/OptimalControlProblems.jl">
